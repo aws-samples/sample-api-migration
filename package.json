@@ -1,0 +1,37 @@
+{
+  "name": "api-migration-cloudfront",
+  "version": "1.0.0",
+  "description": "Zero-downtime API migration with user-aware traffic splitting",
+  "author": "AWS",
+  "license": "MIT-0",
+  "keywords": [
+    "aws",
+    "cloudfront",
+    "api-gateway",
+    "migration",
+    "cdk",
+    "traffic-routing"
+  ],
+  "bin": {
+    "api-gateway-migration-cloudfront": "bin/api-gateway-migration-cloudfront.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/node": "22.7.9",
+    "aws-cdk": "2.1029.3",
+    "cdk-nag": "^2.37.55",
+    "esbuild": "^0.25.10",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.6.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudfront": "^3.0.0",
+    "aws-cdk-lib": "2.215.0",
+    "axios": "^1.12.2",
+    "constructs": "^10.0.0"
+  }
+}
